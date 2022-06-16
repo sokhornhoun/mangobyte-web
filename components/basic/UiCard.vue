@@ -107,7 +107,7 @@
 </template>
 <script>
 export default {
-  name: "UiCard",
+  name: 'UiCard',
   data() {
     return {};
   },

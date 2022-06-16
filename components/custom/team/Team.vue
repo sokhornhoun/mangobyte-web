@@ -214,7 +214,7 @@
 </template>
 <script>
 export default {
-  name: "Team",
+  name: 'TeamPage',
   data() {
     return {};
   },

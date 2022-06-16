@@ -12,12 +12,7 @@
                 Creating Brands
               </v-chip>
               <h2
-                class="
-                  banner1-title
-                  font-weight-bold
-                  text-uppercase
-                  white--text
-                "
+                class="banner1-title font-weight-bold text-uppercase white--text"
               >
                 ONE BILLON PEOPLE USE FACEBOOK
               </h2>
@@ -59,10 +54,10 @@
 </template>
 <script>
 export default {
-  name: "Banner1",
+  name: 'BannerPage1',
   data() {
     return {};
   },
-  methods: {}
+  methods: {},
 };
 </script>

@@ -84,13 +84,12 @@
 
 <script>
 export default {
-  name: "Footer",
+  name: 'FooterComp',
+  components: {},
   data() {
     return {
       data: [],
     };
   },
-  components: {},
 };
 </script>
- 

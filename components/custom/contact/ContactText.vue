@@ -26,7 +26,7 @@
 </template>
 <script>
 export default {
-  name: "ContactText",
+  name: 'ContactText',
   data() {
     return {};
   },

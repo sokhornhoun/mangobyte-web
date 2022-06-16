@@ -26,7 +26,7 @@
         <!-- Desktop view Navigation -->
         <div
           class="navigation"
-          v-bind:class="[isActive ? 'd-block' : '']"
+          :class="[isActive ? 'd-block' : '']"
           @click="isActive = !isActive"
         >
           <ul class="navbar-nav">
@@ -68,14 +68,14 @@
 
 <script>
 export default {
-  name: "Header1",
+  name: 'Header1Page',
   data() {
     return {
       isActive: false,
     };
   },
   methods: {
-    toggleClass: function (event) {
+    toggleClass: function () {
       this.isActive = !this.isActive;
     },
   },

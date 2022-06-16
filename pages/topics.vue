@@ -3,16 +3,15 @@
 </template>
 
 <script>
-import { mapGetters } from "vuex";
 export default {
-  name: "topics",
-  data() {
-    return {};
-  },
+  name: 'TopicsPage',
 
   components: {
     // Categorybanner: () =>
     //   import("@/components/sections/categorybanner/Categorybanner"),
+  },
+  data() {
+    return {};
   },
 };
 </script>

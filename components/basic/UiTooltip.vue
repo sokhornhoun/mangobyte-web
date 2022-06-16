@@ -27,7 +27,7 @@
         <div class="text-center">
           <div class="btn-groups">
             <v-tooltip left>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="accent"
                   elevation="0"
@@ -42,7 +42,7 @@
             </v-tooltip>
 
             <v-tooltip top>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="accent"
                   elevation="0"
@@ -57,7 +57,7 @@
             </v-tooltip>
 
             <v-tooltip bottom>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="accent"
                   elevation="0"
@@ -72,7 +72,7 @@
             </v-tooltip>
 
             <v-tooltip right>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="accent"
                   elevation="0"
@@ -93,7 +93,7 @@
 </template>
 <script>
 export default {
-  name: "UiTooltip",
+  name: 'UiTooltip',
   data() {
     return {};
   },

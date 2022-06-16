@@ -130,7 +130,7 @@
 </template>
 <script>
 export default {
-  name: "Portfolio",
+  name: 'PortfolioPage',
   data() {
     return {};
   },

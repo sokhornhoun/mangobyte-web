@@ -50,7 +50,7 @@
 </template>
 <script>
 export default {
-  name: "UiButton",
+  name: 'UiButton',
   data() {
     return {};
   },

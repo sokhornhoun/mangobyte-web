@@ -43,7 +43,7 @@
 </template>
 <script>
 export default {
-  name: "Banner2",
+  name: 'BannerPage2',
   data() {
     return {};
   },

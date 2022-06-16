@@ -29,14 +29,14 @@
             <v-card>
               <v-card-text>
                 <v-text-field
-                  label="User Name"
                   v-model="uname"
+                  label="User Name"
                   placeholder="Enter username"
                 ></v-text-field>
                 <v-text-field
+                  v-model="email"
                   label="Email"
                   type="email"
-                  v-model="email"
                   placeholder="Email address"
                 ></v-text-field>
                 <v-text-field
@@ -81,19 +81,19 @@
 </template>
 <script>
 export default {
-  name: "UiForm",
+  name: 'UiForm',
   data() {
     return {
-      uname: "",
-      email: "",
-      password: "",
-      cpassword: "",
+      uname: '',
+      email: '',
+      password: '',
+      cpassword: '',
       show1: false,
       show2: false,
       checkbox2: false,
       rules: {
-        required: (value) => !!value || "Required.",
-        min: (v) => v.length >= 8 || "Min 8 characters",
+        required: (value) => !!value || 'Required.',
+        min: (v) => v.length >= 8 || 'Min 8 characters',
         emailMatch: () => "The email and password you entered don't match",
       },
     };

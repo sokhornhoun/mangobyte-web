@@ -27,7 +27,7 @@
 </template>
 <script>
 export default {
-  name: "HeaderText",
+  name: 'HeaderText',
   data() {
     return {};
   },

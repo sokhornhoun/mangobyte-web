@@ -27,7 +27,7 @@
 </template>
 <script>
 export default {
-  name: "FormBannerText",
+  name: 'FormBannerText',
   data() {
     return {};
   },

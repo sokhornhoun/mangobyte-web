@@ -1,5 +1,5 @@
 <template>
-  <div class="banner-wrapper" style="background-color:#a23131">
+  <div class="banner-wrapper" style="background-color: #a23131">
     <v-container>
       <!-- -----------------------------------------------
             Start Banner
@@ -37,10 +37,10 @@
 </template>
 <script>
 export default {
-  name: "Banner404",
+  name: 'Banner404PageS',
   data() {
     return {};
   },
-  methods: {}
+  methods: {},
 };
 </script>

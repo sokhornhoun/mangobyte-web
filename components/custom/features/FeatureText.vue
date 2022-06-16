@@ -27,7 +27,7 @@
 </template>
 <script>
 export default {
-  name: "FeatureText",
+  name: 'FeatureText',
   data() {
     return {};
   },

@@ -155,7 +155,7 @@
 </template>
 <script>
 export default {
-  name: "Testimonial",
+  name: 'TestimonialPage',
   data() {
     return {};
   },

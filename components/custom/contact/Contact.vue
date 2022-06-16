@@ -15,18 +15,18 @@
                 <v-row class="mt-15">
                   <v-col cols="12" md="6" class="py-0">
                     <v-text-field
+                      v-model="name"
                       label="Name"
                       outlined
-                      v-model="name"
                       placeholder="Name"
                     ></v-text-field>
                   </v-col>
                   <v-col cols="12" md="6" class="py-0">
                     <v-text-field
+                      v-model="email"
                       label="Email"
                       outlined
                       type="email"
-                      v-model="email"
                       placeholder="Email"
                     ></v-text-field>
                   </v-col>
@@ -73,11 +73,11 @@
 </template>
 <script>
 export default {
-  name: "Contact",
+  name: 'ContactPage',
   data() {
     return {
-      name: "",
-      email: "",
+      name: '',
+      email: '',
     };
   },
   methods: {},

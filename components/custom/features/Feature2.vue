@@ -201,7 +201,7 @@
 </template>
 <script>
 export default {
-  name: "Feature2",
+  name: 'Feature2Page',
   data() {
     return {};
   },

@@ -27,7 +27,7 @@
         <div class="text-center">
           <div class="btn-groups">
             <v-menu offset-y>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="primary"
                   elevation="0"
@@ -45,7 +45,7 @@
               </v-list>
             </v-menu>
             <v-menu offset-y>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="error"
                   elevation="0"
@@ -63,7 +63,7 @@
               </v-list>
             </v-menu>
             <v-menu offset-y>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="warning"
                   elevation="0"
@@ -81,7 +81,7 @@
               </v-list>
             </v-menu>
             <v-menu offset-y>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="success"
                   elevation="0"
@@ -103,7 +103,7 @@
         <div class="text-center mt-12">
           <div class="btn-groups">
             <v-menu open-on-hover offset-y>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="primary"
                   elevation="0"
@@ -122,7 +122,7 @@
               </v-list>
             </v-menu>
             <v-menu open-on-hover offset-y>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="error"
                   elevation="0"
@@ -141,7 +141,7 @@
               </v-list>
             </v-menu>
             <v-menu open-on-hover offset-y>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="warning"
                   elevation="0"
@@ -160,7 +160,7 @@
               </v-list>
             </v-menu>
             <v-menu open-on-hover offset-y>
-              <template v-slot:activator="{ on, attrs }">
+              <template #activator="{ on, attrs }">
                 <v-btn
                   color="success"
                   elevation="0"
@@ -186,14 +186,14 @@
 </template>
 <script>
 export default {
-  name: "UiMenu",
+  name: 'UiMenu',
   data() {
     return {
       items: [
-        { title: "Click Me" },
-        { title: "Click Me" },
-        { title: "Click Me" },
-        { title: "Click Me 2" },
+        { title: 'Click Me' },
+        { title: 'Click Me' },
+        { title: 'Click Me' },
+        { title: 'Click Me 2' },
       ],
     };
   },

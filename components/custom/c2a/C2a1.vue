@@ -34,7 +34,7 @@
 </template>
 <script>
 export default {
-  name: "C2a1",
+  name: 'C2a1Page',
   data() {
     return {};
   },

@@ -1,12 +1,12 @@
 // const bodyParser = require('body-parser')
-const app = require('express')()
-const fs = require('fs')
+const fs = require('fs');
+const app = require('express')();
 
 // app.use(bodyParser.json())
 app.all('/*', (req, res) => {
-//   res.json({ path : req.path })
-  let rawdata = fs.readFileSync(`./data${req.path}.json`);
-  res.json(JSON.parse(rawdata))
-})
+  //   res.json({ path : req.path })
+  const rawdata = fs.readFileSync(`./data${req.path}.json`);
+  res.json(JSON.parse(rawdata));
+});
 
-module.exports = app
+module.exports = app;

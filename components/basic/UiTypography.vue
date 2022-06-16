@@ -42,7 +42,7 @@
 </template>
 <script>
 export default {
-  name: "UiTypography",
+  name: 'UiTypography',
   data() {
     return {};
   },

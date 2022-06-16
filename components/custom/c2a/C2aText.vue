@@ -27,7 +27,7 @@
 </template>
 <script>
 export default {
-  name: "C2aText",
+  name: 'C2aText',
   data() {
     return {};
   },

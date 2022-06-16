@@ -42,11 +42,7 @@
               <div>
                 <a
                   href="#"
-                  class="
-                    blog-title
-                    text-decoration-none
-                    font-weight-medium font-18
-                  "
+                  class="blog-title text-decoration-none font-weight-medium font-18"
                   >Learn from small things to create something bigger.</a
                 >
                 <p class="mt-10 mb-10">
@@ -54,13 +50,7 @@
                 </p>
                 <a
                   href="#"
-                  class="
-                    text-themecolor
-                    linking
-                    text-decoration-none
-                    d-flex
-                    align-center
-                  "
+                  class="text-themecolor linking text-decoration-none d-flex align-center"
                 >
                   Learn More <i class="mdi mdi-arrow-right"></i>
                 </a>
@@ -84,11 +74,7 @@
               <div>
                 <a
                   href="#"
-                  class="
-                    blog-title
-                    text-decoration-none
-                    font-weight-medium font-18
-                  "
+                  class="blog-title text-decoration-none font-weight-medium font-18"
                   >New Seminar on Newest Food Recipe from World’s Best</a
                 >
                 <p class="mt-10 mb-10">
@@ -96,13 +82,7 @@
                 </p>
                 <a
                   href="#"
-                  class="
-                    text-themecolor
-                    linking
-                    text-decoration-none
-                    d-flex
-                    align-center
-                  "
+                  class="text-themecolor linking text-decoration-none d-flex align-center"
                 >
                   Learn More <i class="mdi mdi-arrow-right"></i>
                 </a>
@@ -126,11 +106,7 @@
               <div>
                 <a
                   href="#"
-                  class="
-                    blog-title
-                    text-decoration-none
-                    font-weight-medium font-18
-                  "
+                  class="blog-title text-decoration-none font-weight-medium font-18"
                   >You should have eagle’s eye on new trends and techonogies</a
                 >
                 <p class="mt-10 mb-10">
@@ -138,13 +114,7 @@
                 </p>
                 <a
                   href="#"
-                  class="
-                    text-themecolor
-                    linking
-                    text-decoration-none
-                    d-flex
-                    align-center
-                  "
+                  class="text-themecolor linking text-decoration-none d-flex align-center"
                 >
                   Learn More <i class="mdi mdi-arrow-right"></i>
                 </a>
@@ -162,7 +132,7 @@
 </template>
 <script>
 export default {
-  name: "Blog",
+  name: 'BlogPage',
   data() {
     return {};
   },

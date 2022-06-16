@@ -127,7 +127,7 @@
 </template>
 <script>
 export default {
-  name: "Pricing",
+  name: 'PricingPage',
   data() {
     return {};
   },

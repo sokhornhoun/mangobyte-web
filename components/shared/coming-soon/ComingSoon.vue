@@ -1,5 +1,5 @@
 <template>
-  <div class="coming-wrapper" ref="coming-soon">
+  <div ref="coming-soon" class="coming-wrapper">
     <v-container>
       <!-- -----------------------------------------------
             Start Coming Soon
@@ -38,10 +38,10 @@
 </template>
 <script>
 export default {
-  name: "ComingSoon",
+  name: 'ComingSoon',
   data() {
     return {};
   },
-  methods: {}
+  methods: {},
 };
 </script>

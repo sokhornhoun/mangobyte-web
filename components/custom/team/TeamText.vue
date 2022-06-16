@@ -27,7 +27,7 @@
 </template>
 <script>
 export default {
-  name: "TeamText",
+  name: 'TeamText',
   data() {
     return {};
   },

@@ -39,8 +39,8 @@
               <h4 class="font-weight-regular font-18">Length Pagination</h4>
 
               <v-pagination
-                class="mt-10"
                 v-model="page"
+                class="mt-10"
                 :length="15"
               ></v-pagination>
             </v-col>
@@ -56,7 +56,7 @@
 </template>
 <script>
 export default {
-  name: "UiPagination",
+  name: 'UiPagination',
   data() {
     return {
       page: 1,

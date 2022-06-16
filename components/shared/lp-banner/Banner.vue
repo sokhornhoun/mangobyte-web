@@ -55,9 +55,9 @@
 </template>
 <script>
 export default {
-  name: "Banner",
+  name: 'BannerPage',
   data() {
     return {};
-  }
+  },
 };
 </script>

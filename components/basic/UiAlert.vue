@@ -49,24 +49,24 @@
 </template>
 <script>
 export default {
-  name: "UiAlert",
+  name: 'UiAlert',
   data() {
     return {
       items: [
         {
-          text: "Home",
+          text: 'Home',
           disabled: false,
-          href: "/",
+          href: '/',
         },
         {
-          text: "Library",
+          text: 'Library',
           disabled: false,
-          href: "/",
+          href: '/',
         },
         {
-          text: "Data",
+          text: 'Data',
           disabled: true,
-          href: "/",
+          href: '/',
         },
       ],
     };

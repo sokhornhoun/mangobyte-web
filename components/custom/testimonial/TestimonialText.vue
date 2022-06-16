@@ -27,7 +27,7 @@
 </template>
 <script>
 export default {
-  name: "TestimonialText",
+  name: 'TestimonialText',
   data() {
     return {};
   },

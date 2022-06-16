@@ -54,7 +54,7 @@
 </template>
 <script>
 export default {
-  name: "Feature3",
+  name: 'Feature3Page',
   data() {
     return {};
   },

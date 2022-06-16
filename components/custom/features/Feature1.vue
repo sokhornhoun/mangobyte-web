@@ -45,13 +45,7 @@
                 </p>
                 <a
                   href="#"
-                  class="
-                    text-themecolor
-                    linking
-                    text-decoration-none
-                    d-flex
-                    align-center
-                  "
+                  class="text-themecolor linking text-decoration-none d-flex align-center"
                 >
                   Explore More <i class="mdi mdi-arrow-right"></i>
                 </a>
@@ -73,13 +67,7 @@
                 </p>
                 <a
                   href="#"
-                  class="
-                    text-themecolor
-                    linking
-                    text-decoration-none
-                    d-flex
-                    align-center
-                  "
+                  class="text-themecolor linking text-decoration-none d-flex align-center"
                 >
                   Explore More <i class="mdi mdi-arrow-right"></i>
                 </a>
@@ -97,7 +85,7 @@
 </template>
 <script>
 export default {
-  name: "Feature1",
+  name: 'Feature1Page',
   data() {
     return {};
   },
