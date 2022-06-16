@@ -2,6 +2,10 @@ import { eslint, typescript } from './config';
 
 export default {
   // Global page headers: https://go.nuxtjs.dev/config-head
+  server: {
+    host: process.env.HOST || 'localhost',
+    port: process.env.PORT || 3000, // default: 8888
+  },
   head: {
     titleTemplate: 'Parade',
     htmlAttrs: {
