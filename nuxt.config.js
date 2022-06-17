@@ -1,10 +1,9 @@
 import { eslint, typescript } from './config';
 
 export default {
-  // Global page headers: https://go.nuxtjs.dev/config-head
   server: {
     host: process.env.HOST || 'localhost',
-    port: process.env.PORT || 3000, // default: 8888
+    port: process.env.PORT || 3000,
   },
   head: {
     titleTemplate: 'Parade',
@@ -20,10 +19,8 @@ export default {
     link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
   },
 
-  // Global CSS: https://go.nuxtjs.dev/config-css
   css: ['~/assets/scss/style.scss'],
 
-  // Customize the progress-bar color
   loading: {
     color: 'DodgerBlue',
     height: '5px',
@@ -31,24 +28,18 @@ export default {
     duration: 3000,
   },
 
-  // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [],
 
-  // Auto import components: https://go.nuxtjs.dev/config-components
   components: true,
 
-  // Modules for dev and build (recommended): https://go.nuxtjs.dev/config-modules
   buildModules: [
-    // https://go.nuxtjs.dev/vuetify
     '@nuxtjs/vuetify',
     '@nuxt/typescript-build',
     '@nuxtjs/eslint-module',
   ],
 
-  // Modules: https://go.nuxtjs.dev/config-modules
   modules: [],
 
-  // Vuetify module configuration: https://go.nuxtjs.dev/config-vuetify
   vuetify: {
     customVariables: ['~/assets/scss/variables.scss'],
     optionsPath: './vuetify.options.js',
@@ -58,7 +49,6 @@ export default {
     },
   },
 
-  // Build Configuration: https://go.nuxtjs.dev/config-build
   build: {},
   eslint,
   typescript,
