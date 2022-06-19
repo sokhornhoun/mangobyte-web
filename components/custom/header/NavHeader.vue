@@ -59,18 +59,14 @@
   </div>
 </template>
 
-<script>
-export default {
-  name: 'NavHeader',
-  data() {
-    return {
-      isActive: false,
-    };
-  },
-  methods: {
-    toggleClass: function () {
-      this.isActive = !this.isActive;
-    },
-  },
-};
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class NavHeader extends Vue {
+  isActive: Boolean = false;
+  toggleClass() {
+    this.isActive = !this.isActive;
+  }
+}
 </script>

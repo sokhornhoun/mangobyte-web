@@ -2,9 +2,6 @@
   <div>
     <div class="feature3-component mini-spacer">
       <v-container class="position-relative">
-        <!-- -----------------------------------------------
-            Start Feature 3 Text
-        ----------------------------------------------- -->
         <v-row>
           <v-col cols="12" lg="10">
             <v-img
@@ -44,20 +41,14 @@
             </v-card>
           </v-col>
         </v-row>
-
-        <!-- -----------------------------------------------
-            End Feature 3 Text
-        ----------------------------------------------- -->
       </v-container>
     </div>
   </div>
 </template>
-<script>
-export default {
-  name: 'Feature3Page',
-  data() {
-    return {};
-  },
-  methods: {},
-};
+
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class FeatureThree extends Vue {}
 </script>

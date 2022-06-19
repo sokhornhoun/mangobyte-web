@@ -2,9 +2,6 @@
   <div>
     <div class="banner1-component">
       <v-container>
-        <!-- -----------------------------------------------
-            Start Banner1
-        ----------------------------------------------- -->
         <v-row justify="center">
           <v-col cols="12" md="7" lg="6" class="d-flex align-center">
             <div class="text-center text-md-left">
@@ -44,20 +41,14 @@
             />
           </v-col>
         </v-row>
-
-        <!-- -----------------------------------------------
-            End Banner1
-        ----------------------------------------------- -->
       </v-container>
     </div>
   </div>
 </template>
-<script>
-export default {
-  name: 'BannerPage1',
-  data() {
-    return {};
-  },
-  methods: {},
-};
+
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class First extends Vue {}
 </script>

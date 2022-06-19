@@ -2,9 +2,6 @@
   <div>
     <div class="feature2-component mini-spacer bg-extra-light">
       <v-container>
-        <!-- -----------------------------------------------
-            Start Feature 2 Text
-        ----------------------------------------------- -->
         <v-row justify="center">
           <v-col cols="12" md="10" lg="7">
             <div class="text-center">
@@ -22,13 +19,6 @@
             </div>
           </v-col>
         </v-row>
-
-        <!-- -----------------------------------------------
-            End Feature 2 Text
-        ----------------------------------------------- -->
-        <!-- -----------------------------------------------
-            Start Feature 2
-        ----------------------------------------------- -->
         <v-row justify="center" class="feature2-spacer">
           <v-col cols="12" lg="6" class="mb-15">
             <v-card elevation="0">
@@ -191,20 +181,14 @@
             </v-card>
           </v-col>
         </v-row>
-
-        <!-- -----------------------------------------------
-            End Feature 2
-        ----------------------------------------------- -->
       </v-container>
     </div>
   </div>
 </template>
-<script>
-export default {
-  name: 'Feature2Page',
-  data() {
-    return {};
-  },
-  methods: {},
-};
+
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class FeatureTwo extends Vue {}
 </script>

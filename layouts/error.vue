@@ -1,36 +1,30 @@
 <template>
   <v-main>
-    <Banner />
+    <shared-lp-banner-error />
   </v-main>
 </template>
 
-<script>
-export default {
-  name: 'ErrorPage',
-  components: {
-    Banner: () => import('@/components/shared/lp-banner/Banner404'),
-  },
+<script lang="ts">
+import { Component, Vue, Prop } from 'nuxt-property-decorator';
+import { ObjectLiteral } from '~/contracts';
+
+@Component({
   layout: 'empty',
-  props: {
-    error: {
-      type: Object,
-      default: null,
-    },
-  },
-  data() {
-    return {
-      pageNotFound: '404 Not Found',
-      otherError: 'An error occurred',
-    };
-  },
+})
+export default class ErrorLayout extends Vue {
+  @Prop({ type: Object }) error!: ObjectLiteral;
+
+  pageNotFound: string = '404 Not Found';
+  otherError: string = 'An error occurred';
+
   head() {
     const title =
       this.error.statusCode === 404 ? this.pageNotFound : this.otherError;
     return {
       title,
     };
-  },
-};
+  }
+}
 </script>
 
 <style scoped>

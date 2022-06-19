@@ -9,18 +9,9 @@
   </div>
 </template>
 
-<script>
-export default {
-  name: 'LogoComp',
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
 
-  data() {
-    return {};
-  },
-};
+@Component
+export default class Logo extends Vue {}
 </script>
-
-<style lang="scss">
-.logo a {
-  display: flex;
-}
-</style>

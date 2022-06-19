@@ -198,12 +198,10 @@
     </div>
   </div>
 </template>
-<script>
-export default {
-  name: 'TeamPage',
-  data() {
-    return {};
-  },
-  methods: {},
-};
+
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class Team extends Vue {}
 </script>

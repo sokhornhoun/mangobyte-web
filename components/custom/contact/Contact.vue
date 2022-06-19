@@ -2,9 +2,6 @@
   <div>
     <div class="mini-spacer">
       <v-container>
-        <!-- -----------------------------------------------
-            Start Contact Form
-        ----------------------------------------------- -->
         <v-row justify="center">
           <v-col cols="12" sm="10" md="12" lg="8">
             <div>
@@ -64,22 +61,18 @@
             </div>
           </v-col>
         </v-row>
-        <!-- -----------------------------------------------
-            End Contact Form
-        ----------------------------------------------- -->
       </v-container>
     </div>
   </div>
 </template>
-<script>
-export default {
-  name: 'ContactPage',
-  data() {
-    return {
-      name: '',
-      email: '',
-    };
-  },
-  methods: {},
-};
+
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class Contact extends Vue {
+  name: string = '';
+  email: string = '';
+  message: string = '';
+}
 </script>

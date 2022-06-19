@@ -1,21 +1,13 @@
 <template>
   <div>
-    <Banner />
-    <AllCustomComponents />
+    <shared-lp-banner />
+    <custom />
   </div>
 </template>
 
-<script>
-export default {
-  name: 'IndexPage',
-  components: {
-    Banner: () => import('@/components/shared/lp-banner/Banner'),
-    AllCustomComponents: () =>
-      import('@/components/custom/AllCustomComponents'),
-  },
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
 
-  data() {
-    return {};
-  },
-};
+@Component
+export default class index extends Vue {}
 </script>

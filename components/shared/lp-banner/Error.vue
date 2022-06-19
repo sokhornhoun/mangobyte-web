@@ -28,12 +28,9 @@
     </v-container>
   </div>
 </template>
-<script>
-export default {
-  name: 'Banner404PageS',
-  data() {
-    return {};
-  },
-  methods: {},
-};
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class BannerError extends Vue {}
 </script>

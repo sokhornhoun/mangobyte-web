@@ -15,11 +15,9 @@
     </v-container>
   </div>
 </template>
-<script>
-export default {
-  name: 'BannerPage',
-  data() {
-    return {};
-  },
-};
+<script script="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class Banner extends Vue {}
 </script>

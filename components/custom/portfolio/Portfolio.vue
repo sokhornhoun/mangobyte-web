@@ -2,9 +2,6 @@
   <div>
     <div class="portfolio-component mini-spacer">
       <v-container>
-        <!-- -----------------------------------------------
-            Start Portfolio Text
-        ----------------------------------------------- -->
         <v-row justify="center">
           <v-col cols="12" sm="10" md="9" lg="7">
             <div class="text-center">
@@ -19,13 +16,6 @@
             </div>
           </v-col>
         </v-row>
-
-        <!-- -----------------------------------------------
-            End Portfolio Text
-        ----------------------------------------------- -->
-        <!-- -----------------------------------------------
-            Start Portfolio
-        ----------------------------------------------- -->
         <v-row class="mt-13">
           <v-col cols="12" md="6" lg="4">
             <v-card class="portfolio-card overflow-hidden">
@@ -120,20 +110,14 @@
             </v-card>
           </v-col>
         </v-row>
-
-        <!-- -----------------------------------------------
-            End Portfolio
-        ----------------------------------------------- -->
       </v-container>
     </div>
   </div>
 </template>
-<script>
-export default {
-  name: 'PortfolioPage',
-  data() {
-    return {};
-  },
-  methods: {},
-};
+
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class Portfolio extends Vue {}
 </script>

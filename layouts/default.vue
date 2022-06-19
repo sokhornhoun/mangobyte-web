@@ -1,35 +1,18 @@
 <template>
   <v-app dark>
-    <!--v-if="$route.name!=='login'"-->
-    <HeaderComp />
+    <Header />
     <v-main>
       <nuxt />
     </v-main>
-    <FooterComp />
+    <Footer />
   </v-app>
 </template>
 
-<script>
-export default {
-  name: 'DefaultPage',
-  components: {
-    HeaderComp: () => import('@/layouts/sections/Header'),
-    FooterComp: () => import('@/layouts/sections/Footer'),
-  },
-  head() {
-    return {
-      title: 'NuxtJs UI kit | Free UI kit built with Vuetify',
-      meta: [
-        {
-          hid: 'description',
-          name: 'NuxtJs UI kit',
-          content: 'NuxtJs UI kit is the best way',
-        },
-      ],
-    };
-  },
-  methods: {},
-};
+<script lang="ts">
+import { Component, Vue } from 'nuxt-property-decorator';
+
+@Component
+export default class DefaultLayout extends Vue {}
 </script>
 
 <style></style>
