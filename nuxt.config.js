@@ -6,7 +6,7 @@ export default {
     port: process.env.PORT || 3000,
   },
   head: {
-    titleTemplate: 'Parade',
+    titleTemplate: 'Mango Byte',
     htmlAttrs: {
       lang: 'en',
     },
@@ -21,14 +21,14 @@ export default {
 
   css: ['~/assets/scss/style.scss'],
 
+  plugin: [],
+
   loading: {
     color: 'DodgerBlue',
     height: '5px',
     continuous: true,
     duration: 3000,
   },
-
-  plugins: [],
 
   components: true,
 
@@ -38,8 +38,6 @@ export default {
     '@nuxtjs/eslint-module',
   ],
 
-  modules: [],
-
   vuetify: {
     customVariables: ['~/assets/scss/variables.scss'],
     optionsPath: './vuetify.options.js',
@@ -48,6 +46,8 @@ export default {
       customProperties: true,
     },
   },
+
+  modules: [],
 
   build: {},
   eslint,

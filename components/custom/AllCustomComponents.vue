@@ -45,28 +45,12 @@
     ./ Portfolio
     ----------------------------------------------- -->
     <!-- -----------------------------------------------
-    Pricing
-    ----------------------------------------------- -->
-    <PricingText />
-    <Pricing />
-    <!-- -----------------------------------------------
-    ./ Pricing
-    ----------------------------------------------- -->
-    <!-- -----------------------------------------------
     Team
     ----------------------------------------------- -->
     <TeamText />
     <Team />
     <!-- -----------------------------------------------
     ./ Team
-    ----------------------------------------------- -->
-    <!-- -----------------------------------------------
-    Testimonial
-    ----------------------------------------------- -->
-    <TestimonialText />
-    <Testimonial />
-    <!-- -----------------------------------------------
-    ./ Testimonial
     ----------------------------------------------- -->
     <Blog />
     <!-- -----------------------------------------------
@@ -96,11 +80,8 @@ export default {
     HeaderText: () => import('@/components/custom/header/HeaderText'),
     BannerText: () => import('@/components/custom/banner/BannerText'),
     FeatureText: () => import('@/components/custom/features/FeatureText'),
-    PricingText: () => import('@/components/custom/pricing/PricingText'),
     TeamText: () => import('@/components/custom/team/TeamText'),
     ContactText: () => import('@/components/custom/contact/ContactText'),
-    TestimonialText: () =>
-      import('@/components/custom/testimonial/TestimonialText'),
     C2aText: () => import('@/components/custom/c2a/C2aText'),
     PortfolioText: () => import('@/components/custom/portfolio/PortfolioText'),
     FormBannerText: () =>
@@ -114,9 +95,7 @@ export default {
     Feature3: () => import('@/components/custom/features/Feature3'),
     FormBanner1: () => import('@/components/custom/form-banner/FormBanner1'),
     Portfolio: () => import('@/components/custom/portfolio/Portfolio'),
-    Pricing: () => import('@/components/custom/pricing/Pricing'),
     Team: () => import('@/components/custom/team/Team'),
-    Testimonial: () => import('@/components/custom/testimonial/Testimonial'),
     Blog: () => import('@/components/custom/blogs/Blog'),
     C2a1: () => import('@/components/custom/c2a/C2a1'),
     C2a2: () => import('@/components/custom/c2a/C2a2'),

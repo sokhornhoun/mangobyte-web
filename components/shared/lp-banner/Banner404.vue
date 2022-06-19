@@ -1,9 +1,6 @@
 <template>
   <div class="banner-wrapper" style="background-color: #a23131">
     <v-container>
-      <!-- -----------------------------------------------
-            Start Banner
-        ----------------------------------------------- -->
       <v-row justify="center">
         <v-col
           cols="12"
@@ -28,10 +25,6 @@
           </div>
         </v-col>
       </v-row>
-
-      <!-- -----------------------------------------------
-            End Banner
-        ----------------------------------------------- -->
     </v-container>
   </div>
 </template>

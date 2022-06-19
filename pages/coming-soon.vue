@@ -1,14 +1,9 @@
 <template>
-  <v-main>
-    <Banner />
-  </v-main>
+  <v-main> </v-main>
 </template>
 
 <script>
 export default {
-  components: {
-    Banner: () => import('@/components/shared/lp-banner/BannerComingSoon'),
-  },
   layout: 'coming-soon',
   props: {
     error: {
