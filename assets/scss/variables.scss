@@ -1,19 +1,15 @@
 // Ref: https://github.com/nuxt-community/vuetify-module#customvariables
-//
+
 // The variables you want to modify
 @import '~vuetify/src/styles/tools/_functions.sass';
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap');
 
-// ==================================== //
 // Global Settings
-// ==================================== //
 $font-size-root: 16px;
 $body-font-family: 'DM Sans', sans-serif !default;
 
-// ==================================== //
 // Button Settings
-// ==================================== //
 $btn-border-radius: 8px;
 $btn-font-weight: 400;
 $btn-letter-spacing: 0 !default;
@@ -43,19 +39,13 @@ $btn-font-sizes: map-deep-merge(
   $btn-font-sizes
 );
 
-// ==================================== //
 // Color Settings
-// ==================================== //
 $color-pack: false;
 
-// ==================================== //
 // Border
-// ==================================== //
 $border-radius-root: 8px !default;
 
-// ==================================== //
 // Headings
-// ==================================== //
 $heading-font-family: 'DM Sans', sans-serif !default;
 
 $headings: () !default;

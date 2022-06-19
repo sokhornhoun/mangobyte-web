@@ -1,15 +1,11 @@
 <template>
   <div>
-    <!-- -----------------------------------------------
-          Start Header
-    ----------------------------------------------- -->
     <v-app-bar
       app
       class="app-header position-relative navbar-light header1"
       flat
     >
       <v-container class="py-0 fill-height">
-        <!-- Logo -->
         <div class="logo">
           <NLink to="/">
             <v-img
@@ -60,15 +56,12 @@
         </v-btn>
       </v-container>
     </v-app-bar>
-    <!-- -----------------------------------------------
-          End Header
-    ----------------------------------------------- -->
   </div>
 </template>
 
 <script>
 export default {
-  name: 'Header1Page',
+  name: 'NavHeader',
   data() {
     return {
       isActive: false,
