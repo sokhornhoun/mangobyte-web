@@ -130,7 +130,7 @@ h6 {
   text-decoration: none;
   color: $heading-color !important;
   &:hover {
-    color: $primary !important;
+    color: $mb-orange !important;
   }
 }
 
@@ -167,7 +167,7 @@ h6 {
 }
 
 .bg-light-info {
-  background-color: #cfecfe;
+  background-color: $light-orange;
 }
 
 .grey--text {
@@ -179,7 +179,7 @@ h6 {
 }
 
 .text-themecolor {
-  color: $accent !important;
+  color: $mb-orange !important;
 }
 
 .bg-info-grediant {

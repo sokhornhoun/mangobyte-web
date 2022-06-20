@@ -30,40 +30,40 @@
 }
 
 // Linear Gredient Buttons
-.btn-danger-gradient {
-  background: $danger;
+.btn-orange-gradient {
+  background: $warning;
   background: -webkit-linear-gradient(
     legacy-direction(to right),
-    $danger,
-    $orange
+    $warning,
+    $mb-orange
   );
   background: -webkit-gradient(
     linear,
     left top,
     right top,
-    from($danger),
-    to($orange)
+    from($mb-orange),
+    to($warning)
   );
-  background: -webkit-linear-gradient(left, $danger, $orange);
-  background: linear-gradient(90deg, $danger 0, $orange);
+  background: -webkit-linear-gradient(left, $warning, $mb-orange);
+  background: linear-gradient(90deg, $warning 0, $mb-orange);
   border: 0px;
 
   &:hover {
     background: $orange;
     background: -webkit-linear-gradient(
       legacy-direction(to right),
-      $orange,
-      $danger
+      $mb-orange,
+      $warning
     );
     background: -webkit-gradient(
       linear,
       left top,
       right top,
-      from($orange),
-      to($danger)
+      from($warning),
+      to($mb-orange)
     );
-    background: -webkit-linear-gradient(left, $orange, $danger);
-    background: linear-gradient(90deg, $orange 0, $danger);
+    background: -webkit-linear-gradient(left, $mb-orange, $warning);
+    background: linear-gradient(90deg, $mb-orange 0, $warning);
   }
 
   &.active,

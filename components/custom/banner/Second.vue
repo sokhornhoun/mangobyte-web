@@ -20,7 +20,7 @@
                   to="/"
                   class="btn-custom-lg btn-arrow"
                   depressed
-                  color="error"
+                  color="warning"
                   elevation="0"
                 >
                   <span>Check My Work</span>

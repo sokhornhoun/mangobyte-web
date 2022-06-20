@@ -47,12 +47,11 @@
                     </div>
                   </v-card-text>
                 </v-col>
-                <v-col cols="12" md="4" class="py-0">
+                <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
-                    block
                     depressed
-                    color="info"
-                    class="linking feature2-action-btn"
+                    color="mangobyte"
+                    class="white--text linking"
                   >
                     Let's Talk <i class="mdi mdi-arrow-right"></i>
                   </v-btn>
@@ -87,12 +86,12 @@
                     </div>
                   </v-card-text>
                 </v-col>
-                <v-col cols="12" md="4" class="py-0">
+                <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
                     block
                     depressed
-                    color="info"
-                    class="linking feature2-action-btn"
+                    color="mangobyte"
+                    class="white--text linking"
                   >
                     Let's Talk <i class="mdi mdi-arrow-right"></i>
                   </v-btn>
@@ -127,12 +126,12 @@
                     </div>
                   </v-card-text>
                 </v-col>
-                <v-col cols="12" md="4" class="py-0">
+                <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
                     block
                     depressed
-                    color="info"
-                    class="linking feature2-action-btn"
+                    color="mangobyte"
+                    class="white--text linking"
                   >
                     Let's Talk <i class="mdi mdi-arrow-right"></i>
                   </v-btn>
@@ -167,12 +166,12 @@
                     </div>
                   </v-card-text>
                 </v-col>
-                <v-col cols="12" md="4" class="py-0">
+                <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
                     block
                     depressed
-                    color="info"
-                    class="linking feature2-action-btn"
+                    color="mangobyte"
+                    class="white--text linking"
                   >
                     Let's Talk <i class="mdi mdi-arrow-right"></i>
                   </v-btn>

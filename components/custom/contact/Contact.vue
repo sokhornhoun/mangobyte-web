@@ -39,7 +39,7 @@
                 <v-btn
                   nuxt
                   to="/"
-                  class="btn-custom-md btn-danger-gradient mt-12"
+                  class="btn-custom-md btn-orange-gradient mt-12"
                   outlined
                   color="white"
                   elevation="0"
@@ -50,14 +50,16 @@
             </div>
           </v-col>
           <v-col cols="12" sm="10" md="12" lg="4">
-            <div class="primary contact-detail-card">
+            <div class="warning contact-detail-card">
               <h2 class="detail-title font-weight-medium white--text">
-                Wrappixel Headquarters
+                Mango Byte
               </h2>
               <p class="mt-15 op-8 mb-0 white--text">251 546 9442</p>
-              <p class="op-8 mb-8 white--text">info@wrappixel.com</p>
-              <p class="mt-15 op-8 mb-0 white--text">601 Sherwood Ave.</p>
-              <p class="op-8 mb-0 white--text">San Bernandino, CA 92404</p>
+              <p class="op-8 mb-8 white--text">info@mango-byte.com</p>
+              <p class="mt-15 op-8 mb-0 white--text">
+                Aquation, #540 Koh Pich St, Koh Pich (Diamond Island),
+              </p>
+              <p class="op-8 mb-0 white--text">Phnom Penh 120101, Cambodia</p>
             </div>
           </v-col>
         </v-row>

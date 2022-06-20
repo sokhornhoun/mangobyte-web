@@ -26,9 +26,9 @@
                     for sure.
                   </p>
                   <v-btn
-                    color="error"
-                    class="btn-custom-lg linking mt-10 btn-arrow"
+                    class="btn-custom-md btn-orange-gradient linking mt-10 btn-arrow white--text"
                     nuxt
+                    color="white"
                     large
                     to="/"
                     elevation="0"
