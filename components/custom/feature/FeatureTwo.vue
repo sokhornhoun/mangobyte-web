@@ -88,7 +88,6 @@
                 </v-col>
                 <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
-                    block
                     depressed
                     color="mangobyte"
                     class="white--text linking"
@@ -128,7 +127,6 @@
                 </v-col>
                 <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
-                    block
                     depressed
                     color="mangobyte"
                     class="white--text linking"
@@ -168,7 +166,6 @@
                 </v-col>
                 <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
-                    block
                     depressed
                     color="mangobyte"
                     class="white--text linking"

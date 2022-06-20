@@ -146,9 +146,7 @@ $headings: map-deep-merge(
   $headings
 );
 
-//
 // Chip
-//
 $chip-selected-opacity: 0.28 !default;
 $icon-sizes: () !default;
 $icon-sizes: map-deep-merge(
@@ -161,9 +159,7 @@ $icon-sizes: map-deep-merge(
   $icon-sizes
 );
 
-// ==================================== //
 // Grid
-// ==================================== //
 $spacer: 2px !default;
 $grid-gutter: $spacer * 15 !default;
 
@@ -172,15 +168,14 @@ $grid-breakpoints: map-deep-merge(
   (
     'xs': 0,
     'sm': 576px,
-    'md': 768px,
-    'lg': 992px,
+    'md': 860px,
+    'lg': 829px,
     'xl': 1600px,
   ),
   $grid-breakpoints
 );
 
 // Container
-
 $container-max-widths: () !default;
 $container-max-widths: map-deep-merge(
   (
@@ -191,9 +186,7 @@ $container-max-widths: map-deep-merge(
   $container-max-widths
 );
 
-// ==================================== //
 // Card
-// ==================================== //
 $card-actions-padding: 20px !default;
 $card-subtitle-padding: 20px !default;
 $card-elevation: 0 !default;

@@ -1,8 +1,8 @@
 <template>
-  <div class="logo">
+  <div>
     <NLink to="/">
       <v-img
-        :src="require('@/assets/images/logos/white-text.png')"
+        :src="require('@/assets/images/logos/mangobyte-logo.png')"
         alt="logo"
       />
     </NLink>

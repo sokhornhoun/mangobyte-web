@@ -10,9 +10,9 @@
             </h1>
           </div>
         </v-col>
-        <v-col cols="12" md="5" lg="4">
+        <v-col cols="12" md="7" lg="6">
           <v-img
-            :src="require('@/assets/images/landingpage/banner-img.png')"
+            :src="require('@/assets/images/landingpage/office.jpg')"
             alt="banner"
           />
         </v-col>

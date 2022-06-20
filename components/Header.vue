@@ -1,13 +1,13 @@
 <template>
   <div>
-    <v-app-bar app absolute class="app-header" flat elevate-on-scroll>
+    <v-app-bar app class="app-header" flat elevate-on-scroll>
       <v-container class="py-0 fill-height">
         <Logo />
 
-        <v-spacer></v-spacer>
-        <v-btn class="d-block d-md-none" text @click="toggleClass()">
-          <v-app-bar-nav-icon class="white--text" />
-        </v-btn>
+        <v-spacer />
+        <div class="d-block d-md-none" text @click="toggleClass()">
+          <v-app-bar-nav-icon />
+        </div>
 
         <div
           class="navigation"
@@ -32,9 +32,9 @@
             <li class="nav-item" text>
               <n-link class="nav-link" nuxt to="/about"> About </n-link>
             </li>
-            <li class="nav-item">
+            <li class="nav-item px-5">
               <v-btn
-                class="white--text"
+                class="white--text pa-2 ma-5"
                 color="warning"
                 depressed
                 nuxt
@@ -58,7 +58,6 @@ import { Component, Vue } from 'nuxt-property-decorator';
 export default class Header extends Vue {
   isActive: Boolean = false;
   toggleClass() {
-    alert('click');
     this.isActive = !this.isActive;
   }
 }
