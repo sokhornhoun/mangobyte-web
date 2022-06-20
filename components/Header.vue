@@ -35,7 +35,7 @@
             <li class="nav-item">
               <v-btn
                 class="white--text"
-                color="mangobyte"
+                color="warning"
                 depressed
                 nuxt
                 target="_blank"
