@@ -1,4 +1,4 @@
-import { eslint, typescript } from './config';
+import { eslint, typescript, i18n } from './config';
 
 export default {
   server: {
@@ -21,7 +21,7 @@ export default {
 
   css: ['~/assets/scss/style.scss'],
 
-  plugin: [],
+  plugin: [{ src: '~/plugins/i18n', mode: 'client' }],
 
   loading: {
     color: 'DodgerBlue',
@@ -47,9 +47,10 @@ export default {
     },
   },
 
-  modules: [],
+  modules: ['@nuxtjs/i18n', '@nuxtjs/dayjs'],
 
   build: {},
+  i18n,
   eslint,
   typescript,
 };
