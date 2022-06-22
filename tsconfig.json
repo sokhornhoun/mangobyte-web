@@ -15,7 +15,14 @@
       "~/*": ["./*"],
       "@/*": ["./*"]
     },
-    "types": ["@types/node", "@nuxt/types"]
+    "types": [
+      "@types/node",
+      "@nuxt/types",
+      "@nuxtjs/dayjs",
+      "@nuxtjs/i18n",
+      "@nuxtjs/vuetify"
+    ],
+    "typeRoots": ["./node_modules/@types", "./@types"]
   },
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules", ".nuxt", "dist"]
 }

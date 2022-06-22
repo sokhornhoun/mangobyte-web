@@ -50,8 +50,8 @@
                 <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
                     depressed
-                    color="mangobyte"
-                    class="white--text linking"
+                    color="warning"
+                    class="linking btn-custom-lg btn-arrow"
                   >
                     Let's Talk <i class="mdi mdi-arrow-right"></i>
                   </v-btn>
@@ -89,8 +89,8 @@
                 <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
                     depressed
-                    color="mangobyte"
-                    class="white--text linking"
+                    color="warning"
+                    class="linking btn-custom-lg btn-arrow"
                   >
                     Let's Talk <i class="mdi mdi-arrow-right"></i>
                   </v-btn>
@@ -125,11 +125,11 @@
                     </div>
                   </v-card-text>
                 </v-col>
-                <v-col cols="12" md="4" class="py-0 align-self-center">
+                <v-col cols="12" md="4" class="py-0 align-self-center warn">
                   <v-btn
                     depressed
-                    color="mangobyte"
-                    class="white--text linking"
+                    color="warning"
+                    class="linking btn-custom-lg btn-arrow"
                   >
                     Let's Talk <i class="mdi mdi-arrow-right"></i>
                   </v-btn>
@@ -167,8 +167,8 @@
                 <v-col cols="12" md="4" class="py-0 align-self-center">
                   <v-btn
                     depressed
-                    color="mangobyte"
-                    class="white--text linking"
+                    color="warning"
+                    class="linking btn-custom-lg btn-arrow"
                   >
                     Let's Talk <i class="mdi mdi-arrow-right"></i>
                   </v-btn>

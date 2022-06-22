@@ -1,6 +1,7 @@
-import { eslint, typescript } from './config';
+import { eslint, typescript, i18n, vuetify } from './config';
 
 export default {
+  ssr: false,
   server: {
     host: process.env.HOST || 'localhost',
     port: process.env.PORT || 3000,
@@ -33,23 +34,16 @@ export default {
   components: true,
 
   buildModules: [
-    '@nuxtjs/vuetify',
     '@nuxt/typescript-build',
     '@nuxtjs/eslint-module',
+    '@nuxtjs/vuetify',
   ],
 
-  vuetify: {
-    customVariables: ['~/assets/scss/variables.scss'],
-    optionsPath: './vuetify.options.js',
-    treeShake: true,
-    options: {
-      customProperties: true,
-    },
-  },
-
-  modules: [],
+  modules: ['@nuxtjs/i18n', '@nuxtjs/dayjs'],
 
   build: {},
+  i18n,
   eslint,
+  vuetify,
   typescript,
 };

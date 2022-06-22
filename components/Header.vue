@@ -16,37 +16,39 @@
         >
           <ul class="navbar-nav">
             <li class="nav-item" text>
-              <n-link class="nav-link" nuxt to="/"> Service </n-link>
-            </li>
-            <li class="nav-item" text>
-              <n-link class="nav-link" nuxt to="/portfolio"> Portfolio </n-link>
-            </li>
-            <li class="nav-item" text>
-              <n-link class="nav-link" nuxt to="/project-flow">
-                Project Flow
+              <n-link class="nav-link" nuxt to="/">
+                {{ $t('common.headers.service') }}
               </n-link>
             </li>
             <li class="nav-item" text>
-              <n-link class="nav-link" nuxt to="/crew"> Crew </n-link>
+              <n-link class="nav-link" nuxt to="/portfolio">
+                {{ $t('common.headers.portfolio') }}
+              </n-link>
             </li>
             <li class="nav-item" text>
-              <n-link class="nav-link" nuxt to="/about"> About </n-link>
+              <n-link class="nav-link" nuxt to="/project-flow">
+                {{ $t('common.headers.projectFlow') }}
+              </n-link>
             </li>
-            <li class="nav-item px-5">
-              <v-btn
-                class="white--text pa-2 ma-5"
-                color="warning"
-                depressed
-                nuxt
-                target="_blank"
-                to="/contact"
-              >
-                Contact
-              </v-btn>
+            <li class="nav-item" text>
+              <n-link class="nav-link" nuxt to="/crew">
+                {{ $t('common.headers.crew') }}
+              </n-link>
+            </li>
+            <li class="nav-item" text>
+              <n-link class="nav-link" nuxt to="/about">
+                {{ $t('common.headers.about') }}
+              </n-link>
+            </li>
+            <li class="nav-item">
+              <n-link class="nav-link" color="warning" nuxt to="/contact">
+                {{ $t('common.headers.contact') }}
+              </n-link>
             </li>
           </ul>
         </div>
       </v-container>
+      <lang-switcher />
     </v-app-bar>
   </div>
 </template>
