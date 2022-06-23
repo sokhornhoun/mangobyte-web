@@ -1,0 +1,8 @@
+{
+  "nuxt-component": {
+    "prefix": ["nuxt", "nuxt-component"],
+    "body": [
+      "<template>\n  <div></div>\n</template>\n\n<script lang=\"ts\">\nimport { Component, Vue } from 'nuxt-property-decorator'\n\n@Component\nexport default class ${TM_FILENAME_BASE} extends Vue {}\n</script>"
+    ]
+  }
+}
