@@ -27,7 +27,7 @@
     </v-container>
   </div>
 </template>
-<script script="ts">
+<script lang="ts">
 import { Component, Vue } from 'nuxt-property-decorator';
 
 @Component

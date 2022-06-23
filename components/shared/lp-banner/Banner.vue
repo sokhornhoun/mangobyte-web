@@ -11,16 +11,13 @@
           </div>
         </v-col>
         <v-col cols="12" md="7" lg="6">
-          <v-img
-            :src="require('@/assets/images/landingpage/office.jpg')"
-            alt="banner"
-          />
+          <v-img src="@/assets/images/landingpage/office.jpg" alt="banner" />
         </v-col>
       </v-row>
     </v-container>
   </div>
 </template>
-<script script="ts">
+<script lang="ts">
 import { Component, Vue } from 'nuxt-property-decorator';
 
 @Component

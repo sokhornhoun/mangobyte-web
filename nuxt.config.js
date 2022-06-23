@@ -1,4 +1,10 @@
-import { eslint, typescript, i18n, vuetify } from './config';
+import {
+  eslint,
+  typescript,
+  i18n,
+  vuetify,
+  webpackOptimisations,
+} from './config';
 
 export default {
   ssr: false,
@@ -37,6 +43,7 @@ export default {
     '@nuxt/typescript-build',
     '@nuxtjs/eslint-module',
     '@nuxtjs/vuetify',
+    'nuxt-webpack-optimisations',
   ],
 
   modules: ['@nuxtjs/i18n', '@nuxtjs/dayjs'],
@@ -46,4 +53,5 @@ export default {
   eslint,
   vuetify,
   typescript,
+  webpackOptimisations,
 };

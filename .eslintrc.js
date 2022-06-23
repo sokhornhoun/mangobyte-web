@@ -12,6 +12,8 @@ module.exports = {
   ],
   plugins: ['prettier'],
   rules: {
+    'import/export': 0,
+    'import/named': 0,
     'vue/require-component-is': 0,
     'vue/max-attributes-per-line': 0,
     'no-console': ['error', { allow: ['warn', 'error'] }],

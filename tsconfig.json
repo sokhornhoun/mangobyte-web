@@ -20,7 +20,8 @@
       "@nuxt/types",
       "@nuxtjs/dayjs",
       "@nuxtjs/i18n",
-      "@nuxtjs/vuetify"
+      "@nuxtjs/vuetify",
+      "nuxt-webpack-optimisations"
     ],
     "typeRoots": ["./node_modules/@types", "./@types"]
   },
