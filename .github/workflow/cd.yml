@@ -1,0 +1,93 @@
+name: Deployment
+on:
+  workflow_dispatch:
+    branches:
+      - master
+      - staging
+      - develop
+    inputs:
+      environment:
+        type: choice
+        description: Select the environment
+        required: true
+        options: ['develop', 'master']
+        default: 'develop'
+
+jobs:
+  DeployDev:
+    runs-on: ${{ matrix.os }}
+
+    strategy:
+      matrix:
+        os: [ubuntu-latest]
+        node: [16.x]
+
+    name: Deploy to develop
+    if: github.event.inputs.environment == 'develop'
+    environment:
+      name: development
+    concurrency: development
+    env:
+      API_URL:
+      API_KEY:
+      PROXY: true
+      APP_LANGES: ja
+      API_PREFIX:
+
+    steps:
+      - name: Checkout 🛎
+        uses: actions/checkout@v2
+        with:
+          ref: develop
+
+      - name: Setup node env 🏗
+        uses: actions/setup-node@v2.1.5
+        with:
+          node-version: ${{ matrix.node }}
+          check-latest: true
+
+      - name: Install dependencies
+        run: yarn
+
+      #- name: Run linter 👀
+      #  run: yarn lint
+
+      - name: Generate
+        run: yarn generate
+
+      - name: Deploy
+        uses: easingthemes/ssh-deploy@main
+        env:
+          ARGS: -avzr --delete
+          SOURCE: dist/
+          REMOTE_HOST: ${{secrets.DEV_HOST}}
+          REMOTE_USER: ${{secrets.DEV_SSH_USER}}
+          SSH_PRIVATE_KEY: ${{secrets.DEV_SSH_KEY}}
+          TARGET: /var/www/mangobyte
+          # EXCLUDE:
+
+  DeployStg:
+    name: Deploy to staging
+    if: github.event.inputs.environment == 'staging'
+    runs-on: ubuntu-latest
+    environment:
+      name: staging
+      url: 'https://staging.myapp.com'
+    concurrency: staging
+    steps:
+      - name: Deploy
+        run: |
+          echo I am deploying!
+
+  DeployProd:
+    name: Deploy to production
+    if: github.event.inputs.environment == 'master'
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: 'https://www.myapp.com'
+    concurrency: production
+    steps:
+      - name: Deploy
+        run: |
+          echo I am deploying!
