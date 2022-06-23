@@ -1,7 +1,9 @@
 <template>
   <div>
+    <Header />
     <shared-lp-banner />
     <custom />
+    <Footer />
   </div>
 </template>
 
