@@ -1,18 +1,15 @@
-## Build Setup
+# mangobyte-web
 
 ```bash
 # install dependencies
-$ npm install
+$ yarn install
 
 # serve with hot reload at localhost:3000
-$ npm run dev
+$ yarn dev
 
 # build for production and launch server
-$ npm run build
-$ npm run start
-
-# generate static project
-$ npm run generate
+$ yarn build
+$ yarn start
 ```
 
 For detailed explanation on how things work, check out the [documentation](https://nuxtjs.org).
@@ -65,4 +62,4 @@ This directory contains your Vuex store files. Creating a file in this directory
 
 More information about the usage of this directory in [the documentation](https://nuxtjs.org/docs/2.x/directory-structure/store).
 
-# mangobyte-web
+---
