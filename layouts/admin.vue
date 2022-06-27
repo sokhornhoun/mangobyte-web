@@ -1,7 +1,11 @@
 <template>
   <div>
-    <v-app-bar app class="bg-dark">Admin</v-app-bar>
-    <nuxt />
+    <v-app>
+      <admin-navigation />
+      <v-main class="mx-5 my-8">
+        <nuxt />
+      </v-main>
+    </v-app>
   </div>
 </template>
 
