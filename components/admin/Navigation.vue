@@ -56,7 +56,6 @@ import { NAVIGATION } from '~/constants/admin';
 export default class Navigation extends Vue {
   navigation = NAVIGATION;
   miniVariant = false;
-  clipped = true;
   drawer = true;
 }
 </script>
