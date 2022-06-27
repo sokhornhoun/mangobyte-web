@@ -1,13 +1,10 @@
 <template>
-  <v-app dark>
-    <Header />
+  <v-app>
     <v-main>
       <nuxt />
     </v-main>
-    <Footer />
   </v-app>
 </template>
-
 <script lang="ts">
 import { Component, Vue } from 'nuxt-property-decorator';
 
